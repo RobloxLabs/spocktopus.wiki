@@ -1,1 +1,1 @@
-Platform domains are assemblies that reside within the `Platform` namespace. These assemblies contain platform-objects, platform-object factories, and entity factories depending on their implementation.
+Platform domains are assemblies that reside within the `Platform` namespace. These assemblies contain platform objects, platform-object factories, and entity factories depending on their implementation.
