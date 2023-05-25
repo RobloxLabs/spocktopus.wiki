@@ -1,1 +1,3 @@
 Platform domains are assemblies that reside within the `Platform` namespace. These assemblies contain platform objects, platform-object factories, and entity factories or service clients depending on their implementation.
+
+These assemblies should contain a `DomainFactories` object. `Platform.Membership`, for example, contains `MembershipDomainFactories`. A `DomainFactories` object is populated with the platform-object factories within the current domain.
